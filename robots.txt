@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alasawinah.netlify.app/sitemap.xml
