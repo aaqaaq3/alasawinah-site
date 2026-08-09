@@ -9,6 +9,8 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    # منع الفهرسة أثناء المراجعة — يُحذف هذا السطر عند اعتماد المحتوى
+    X-Robots-Tag = "noindex, nofollow"
 
 [[headers]]
   for = "/assets/*"

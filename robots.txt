@@ -1,4 +1,3 @@
+# الموقع قيد المراجعة — ممنوع الفهرسة مؤقتًا
 User-agent: *
 Allow: /
-
-Sitemap: https://alasawinah.netlify.app/sitemap.xml
